@@ -19,7 +19,7 @@ dependencies = [
     "numpy",
     "hydra-core",
     "datasets",
-    "transformers==4.51.3",
+    "transformers==5.10.1",
     "tensorboard",
     "wandb",
     "requests",
